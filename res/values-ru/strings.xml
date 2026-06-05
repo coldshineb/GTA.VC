@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_google_play_services_notification_ticker">Ошибка сервисов Google Play</string>
+    <string name="common_google_play_services_notification_needs_installation_title">Для работы приложения требуется установить сервисы Google Play</string>
+    <string name="common_google_play_services_notification_needs_update_title">Для работы приложения требуется обновить сервисы Google Play</string>
+    <string name="common_google_play_services_needs_enabling_title">Для работы приложения требуется включить сервисы Google Play</string>
+    <string name="common_google_play_services_error_notification_requested_by_msg">Источник запроса: %1$s</string>
+    <string name="common_google_play_services_install_title">Установите Сервисы Google Play</string>
+    <string name="common_google_play_services_install_text_phone">Для работы этого приложения требуется установить Сервисы Google Play.</string>
+    <string name="common_google_play_services_install_text_tablet">Для работы этого приложения требуется установить Сервисы Google Play.</string>
+    <string name="common_google_play_services_install_button">Установить</string>
+    <string name="common_google_play_services_enable_title">Включите Сервисы Google Play</string>
+    <string name="common_google_play_services_enable_text">Для работы этого приложения требуется включить Сервисы Google Play.</string>
+    <string name="common_google_play_services_enable_button">Включить</string>
+    <string name="common_google_play_services_update_title">Обновите Сервисы Google Play</string>
+    <string name="common_google_play_services_update_text">Для работы этого приложения требуется обновить Сервисы Google Play.</string>
+    <string name="common_google_play_services_network_error_title">Ошибка сети</string>
+    <string name="common_google_play_services_network_error_text">Для работы с Google Play требуется подключение к сети.</string>
+    <string name="common_google_play_services_invalid_account_title">Недействительный аккаунт</string>
+    <string name="common_google_play_services_invalid_account_text">Этого аккаунта нет на устройстве. Выберите другой.</string>
+    <string name="common_google_play_services_unknown_issue">Неизвестная ошибка с Сервисами Google Play.</string>
+    <string name="common_google_play_services_unsupported_title">Сервисы Google Play</string>
+    <string name="common_google_play_services_unsupported_text">Сервисы Google Play, необходимые для работы некоторых приложений, не поддерживаются на вашем устройстве. Обратитесь к производителю.</string>
+    <string name="common_google_play_services_unsupported_date_text">Проверьте правильность даты, указанной на устройстве.</string>
+    <string name="common_google_play_services_update_button">Обновить</string>
+    <string name="common_signin_button_text">Войти</string>
+    <string name="common_signin_button_text_long">Войти в аккаунт Google</string>
+    <string name="app_name">Grand Theft Auto III</string>
+    <string name="RETURN_TEXT">Игра запущена - Вернуться в игру?</string>
+    <string name="DATA_ACCESS_ERROR">Ошибка доступа к данным</string>
+    <string name="DATA_ACCESS_ERROR_MESSAGE">"Невозможно получить доступ к каталогу с внешними файлами.
+Убедитесь, что USB доступ не включен"</string>
+    <string name="LICENSE_ERROR">Невозможно подтвердить лицензию</string>
+    <string name="LICENSE_ERROR_MESSAGE">Не удалось найти действующую лицензию на это приложение. Пожалуйста, обратитесь в службу поддержки для получения дополнительной информации. Приложение будет закрыто.</string>
+    <string name="ADDITIONAL_DATA_NEEDED">Для запуска игры необходимо загрузить дополнительные файлы через Интернет.</string>
+    <string name="DATA_INACCESSIBLE">Не удалось загрузить данные! Пожалуйста, убедитесь, что у вас есть активное подключение к сети!</string>
+    <string name="LOADING_MESSAGE">Загрузка. Пожалуйста, подождите...</string>
+    <string name="DOWNLOAD_COMPLETE">Загрузка завершена</string>
+    <string name="ESTIMATED_COMPLETION_TEXT">Время до окончания</string>
+    <string name="MINUTES_TEXT">мин</string>
+    <string name="SECONDS_TEXT">сек</string>
+    <string name="DOWNLOADING_FILES_TEXT">Загрузка дополнительных файлов</string>
+    <string name="PLEASE_WAIT_TEXT">Пожалуйста, подождите...</string>
+    <string name="FILES_TEXT">файлов</string>
+    <string name="FATAL_AUDIO_EXTRACTION">Ошибка извлечения звука.</string>
+    <string name="AUDIO_EXTRACTION_ERROR_MESSAGE">"Произошла фатальная ошибка извлечения аудио.
+Убедитесь, что у вас достаточно памяти."</string>
+    <string name="APPLICATION_EXITING_TEXT">Приложение будет закрыто.</string>
+    <string name="EXPANDING_AUDIO_FILES">Расширение аудио файлов, пожалуйста, подождите...</string>
+    <string name="EXIT_BUTTON">Выход</string>
+    <string name="NEXT_BUTTON">Далее</string>
+    <string name="CANCEL_BUTTON">Отмена</string>
+    <string name="ACCEPT_EULA_BUTTON">Принять</string>
+    <string name="DECLARE_EULA_BUTTON">Отклонить</string>
+    <string name="CANNOT_WRITE_DATA">Data write error. Is the Internal Memory or SDCard available?</string>
+    <string name="CANNOT_DOWNLOAD_LL_DATA">Data download authorization error. Is the time on your device set correctly?</string>
+    <string name="EULA1" />
+    <string name="EULA3" />
+    <string name="EULA4" />
+    <string name="EULA2">"Вы можете использовать эту игру в соответствии с лицензионным соглашением, опубликованным по адресу rockstargames.com/eula. Для получения доступа к особым (открываемым, загружаемым или сетевым) материалам, услугам или функциям может потребоваться ввод одноразового кода, внесение дополнительной платы и/или регистрация учетной записи через Интернет (для лиц, которым исполнилось 13 лет). Передать этот доступ другим лицам нельзя. Для использования некоторых функций может потребоваться подключение к Интернету, также они могут быть доступны не для всех игроков, а в течение 30 суток могут измениться условия предоставления услуг, либо сами услуги могут быть изменены или ликвидированы.
+
+Все содержание игры полностью вымышлено и никак не связано с реально существующими лицами, объектами и событиями. Разработчики и издатели игры никоим образом не поддерживают и не одобряют поведение, показанное в ней. Незаконное копирование игры, ее инженерный анализ, трансляция, публичная демонстрация, сдача в аренду и обход защиты от копирования строго запрещены.
+
+Rockstar Games 622 Broadway, New York, NY 10012 ©1999-2012 Rockstar Games, Inc. Rockstar Games, the Rockstar Games, Grand Theft Auto и соответствующие логотипы являются товарными знаками и/или зарегистрированными товарными знаками Take-Two Interactive Software, Inc. в США и/или других странах. Пиктограммы возрастного рейтинга и прочие обозначения и товарные знаки принадлежат соответствующим владельцам. Все права сохранены. 
+
+Информация о том, как вы играете, может быть показана на веб-страницах и в списках лидеров, включая расположенные по адресу http://www.rockstargames.com/socialclub. 
+
+В процессе игры вы можете выиграть различные призы. Дополнительная информация приведена по адресу http://www.rockstargames.com/socialclub/events.
+
+Подробности, официальные правила и сведения о том, как отказаться от некоторых функций Social Club, вы можете найти по адресу http://www.rockstargames.com/socialclub/privacy. 
+
+Описанные положения не имеют силы там, где противоречат законодательству. Покупка не обязательна. Поддерживается Rockstar Games, 622 Broadway, New York, NY, USA."</string>
+    <string name="auth_client_using_bad_version_title">Версия сервисов Google Play неисправна</string>
+    <string name="auth_client_needs_enabling_title">Для работы приложения требуется включить сервисы Google Play</string>
+    <string name="auth_client_needs_installation_title">Для работы приложения требуется установить сервисы Google Play</string>
+    <string name="auth_client_needs_update_title">Для работы приложения требуется обновить сервисы Google Play</string>
+    <string name="auth_client_play_services_err_notification_msg">Ошибка сервисов Google Play</string>
+    <string name="auth_client_requested_by_msg">Запрос от приложения \"%1$s\"</string>
+    <string name="xperiaplayoptimized_content">true</string>
+</resources>

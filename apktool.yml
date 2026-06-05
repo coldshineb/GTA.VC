@@ -1,0 +1,37 @@
+version: 2.12.1
+apkFileName: com.rockstargames.gtavc-1.07-free-www.apksum.com.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 9
+  targetSdkVersion: 21
+packageInfo:
+  forcedPackageId: 127
+versionInfo:
+  versionCode: 18
+  versionName: 1.07
+doNotCompress:
+- arsc
+- png
+- assets/SPLASH1.PNG
+- assets/TEXT/american.gxt
+- assets/TEXT/french.gxt
+- assets/TEXT/german.gxt
+- assets/TEXT/italian.gxt
+- assets/TEXT/japanese.gxt
+- assets/TEXT/korean.gxt
+- assets/TEXT/russian.gxt
+- assets/TEXT/spanish.gxt
+- assets/assetfile.txt
+- assets/data/DrawBackfaces.txt
+- assets/data/ShadedMeshes.txt
+- assets/data/WhiteMeshes.txt
+- assets/data/handling.cfg
+- assets/data/main.scm
+- assets/data/weapon.dat
+- assets/filelist.txt
+- assets/texdb/cut_low.dir
+- assets/texdb/cut_low.img
+- assets/texdb/gta3img.txt
+- assets/textures/FONTS/JapaneseFont.met
