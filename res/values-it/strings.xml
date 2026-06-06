@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_google_play_services_enable_button">Attiva</string>
+    <string name="common_google_play_services_enable_text">%1$s non funzionerà se non attivi Google Play Services.</string>
+    <string name="common_google_play_services_enable_title">Attiva Google Play Services</string>
+    <string name="common_google_play_services_install_button">Installa</string>
+    <string name="common_google_play_services_install_text">"L'app %1$s non funzionerà senza Google Play Services, non presente sul tuo dispositivo."</string>
+    <string name="common_google_play_services_install_title">Installa Google Play Services</string>
+    <string name="common_google_play_services_notification_channel_name">Disponibilità di Google Play Services</string>
+    <string name="common_google_play_services_notification_ticker">Errore Google Play Services</string>
+    <string name="common_google_play_services_unknown_issue">%1$s sta riscontrando problemi con Google Play Services. Riprova.</string>
+    <string name="common_google_play_services_unsupported_text">%1$s non funzionerà senza Google Play Services, non supportati dal tuo dispositivo.</string>
+    <string name="common_google_play_services_update_button">Aggiorna</string>
+    <string name="common_google_play_services_update_text">%1$s non funzionerà se non aggiorni Google Play Services.</string>
+    <string name="common_google_play_services_update_title">Aggiorna Google Play Services</string>
+    <string name="common_google_play_services_updating_text">%1$s non funzionerà senza Google Play Services, attualmente in fase di aggiornamento.</string>
+    <string name="common_google_play_services_wear_update_text">"È richiesta una nuova versione di Google Play Services. L'aggiornamento automatico verrà eseguito a breve."</string>
+    <string name="common_open_on_phone">Apri sul telefono</string>
+    <string name="common_signin_button_text">Accedi</string>
+    <string name="common_signin_button_text_long">Accedi con Google</string>
+    <string name="fcm_fallback_notification_channel_label">Varie</string>
+    <string name="s1">Salva immagine</string>
+    <string name="s2">"Consentire ad AdMob di memorizzare l'immagine nella galleria Immagini?"</string>
+    <string name="s3">Accetto</string>
+    <string name="s4">Rifiuto</string>
+    <string name="s5">Crea evento di calendario</string>
+    <string name="s6">Consentire ad AdMob di creare un evento di calendario?</string>
+    <string name="s7">Annuncio di testo</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="ACCEPT_EULA_BUTTON">Accetta</string>
+    <string name="ADDITIONAL_DATA_NEEDED">Per giocare è necessario scaricare da Internet alcuni file aggiuntivi.</string>
+    <string name="APPLICATION_EXITING_TEXT">"L'applicazione verrà chiusa."</string>
+    <string name="AUDIO_EXTRACTION_ERROR_MESSAGE">"There was a fatal error extracting the audio.
+Make sure you have enough memory on"</string>
+    <string name="CANCEL_BUTTON">Annulla</string>
+    <string name="CANNOT_DOWNLOAD_LL_DATA">"Errore nell'autorizzazione del download dei dati. L'orario è stato impostato correttamente?"</string>
+    <string name="CANNOT_WRITE_DATA">Errore nella scrittura dei dati. Hai a disposizione della memoria interna o una SDCard?</string>
+    <string name="DATA_ACCESS_ERROR">Errore di accesso ai dati.</string>
+    <string name="DATA_ACCESS_ERROR_MESSAGE">"Impossibile accedere alla cartella dei file esterni.
+Assicurati che la condivisione USB non sia attivata."</string>
+    <string name="DATA_INACCESSIBLE">Non è stato possibile scaricare i dati! Assicurati di avere una connessione Internet attiva!</string>
+    <string name="DECLARE_EULA_BUTTON">Rifiuta</string>
+    <string name="DOWNLOADING_FILES_TEXT">Download dei file aggiuntivi...</string>
+    <string name="DOWNLOAD_COMPLETE">Download completato.</string>
+    <string name="ESTIMATED_COMPLETION_TEXT">Tempo stimato per il download</string>
+    <string name="EULA1" />
+    <string name="EULA2">"L'utilizzo del gioco è soggetto alla licenza disponibile online all'indirizzo rockstargames.com/eula. L'accesso a caratteristiche speciali come contenuti, servizi e funzionalità esclusivi, sbloccabili, scaricabili o online può richiedere l'utilizzo di un codice monouso, una spesa aggiuntiva e/o la registrazione di un account online (per i maggiori di 13 anni). L'accesso alle funzionalità speciali potrebbe richiedere la connessione a Internet, potrebbe non essere disponibile per tutti gli utenti e potrebbe, con un preavviso di 30 giorni, essere terminato, modificato oppure offerto a condizioni diverse.
+
+I contenuti di questo videogioco sono puramente di fantasia e non intendono rappresentare eventi, persone o entità reali. Gli sviluppatori e gli editori del videogioco non approvano, accettano o incoraggiano i comportamenti riprodotti nel videogioco stesso. La copia, l'ingegneria inversa, la trasmissione, l'esecuzione in pubblico, il noleggio, il gioco a pagamento non autorizzati e l'aggiramento della protezione dalla copia sono severamente vietati.
+
+Rockstar Games 622 Broadway, New York, NY 10012 ©1999-2012  Rockstar Games, Inc. Rockstar Games, Grand Theft Auto e i rispettivi logo sono marchi commerciali e/o marchi commerciali registrati di Take-Two Interactive Software, Inc. negli USA e/o in altri paesi. Le icone di classificazione e tutti gli altri marchi e marchi commerciali sono di proprietà dei rispettivi detentori. Tutti i diritti riservati.  
+
+Le tue informazioni di gioco potrebbero essere visualizzate su pagine e classifiche web, incluse quelle contenute su http://www.rockstargames.com/socialclub.  
+
+Giocando potresti acquisire l'idoneità a ricevere dei premi. Controlla su http://www.rockstargames.com/socialclub/events.
+
+Per ulteriori dettagli, regole ufficiali, o per scegliere di non usufruire di alcune funzionalità del Social Club, visita http://www.rockstargames.com/socialclub/privacy. 
+
+Concorsi non validi dove proibiti. Nessun acquisto necessario. Sponsorizzato da Rockstar Games, 622 Broadway, New York, NY, USA."</string>
+    <string name="EULA3" />
+    <string name="EULA4" />
+    <string name="EXIT_BUTTON">Esci</string>
+    <string name="EXPANDING_AUDIO_FILES">Estrazione file audio... Attendere...</string>
+    <string name="FATAL_AUDIO_EXTRACTION">Error Extracting Audio.</string>
+    <string name="FILES_TEXT">file</string>
+    <string name="LICENSE_ERROR">Impossibile confermare la licenza.</string>
+    <string name="LICENSE_ERROR_MESSAGE">"Non è stato possibile confermare il possesso di una licenza valida per quest'applicazione. Contatta il Supporto Clienti per informazioni. L'applicazione verrà chiusa."</string>
+    <string name="LOADING_MESSAGE">Caricamento in corso. Attendere...</string>
+    <string name="MINUTES_TEXT">minuti</string>
+    <string name="NEXT_BUTTON">Avanti</string>
+    <string name="PLEASE_WAIT_TEXT">Attendere...</string>
+    <string name="RETURN_TEXT">In esecuzione - Tornare al gioco?</string>
+    <string name="SECONDS_TEXT">secondi</string>
+    <string name="app_name">GTA III 10° ANNIVERSARIO</string>
+    <string name="xperiaplayoptimized_content">true</string>
+</resources>
