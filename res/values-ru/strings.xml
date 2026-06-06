@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="common_google_play_services_enable_button">Включить</string>
+    <string name="common_google_play_services_enable_text">Для работы приложения \"%1$s\" требуется включить сервисы Google Play.</string>
+    <string name="common_google_play_services_enable_title">Включите сервисы Google Play</string>
+    <string name="common_google_play_services_install_button">Установить</string>
+    <string name="common_google_play_services_install_text">Для работы приложения \"%1$s\" требуется установить сервисы Google Play.</string>
+    <string name="common_google_play_services_install_title">Установите сервисы Google Play</string>
+    <string name="common_google_play_services_notification_channel_name">Доступность сервисов Google Play</string>
+    <string name="common_google_play_services_notification_ticker">Ошибка сервисов Google Play</string>
+    <string name="common_google_play_services_unknown_issue">Приложению \"%1$s\" не удается подключиться к сервисам Google Play. Повторите попытку.</string>
+    <string name="common_google_play_services_unsupported_text">Для работы с приложением \"%1$s\" требуются сервисы Google Play. Они не поддерживаются на вашем устройстве.</string>
+    <string name="common_google_play_services_update_button">Обновить</string>
+    <string name="common_google_play_services_update_text">Чтобы запустить приложение \"%1$s\", обновите сервисы Google Play.</string>
+    <string name="common_google_play_services_update_title">Обновите сервисы Google Play</string>
+    <string name="common_google_play_services_updating_text">Сервисы Google Play, необходимые для работы приложения \"%1$s\", в настоящий момент обновляются.</string>
+    <string name="common_google_play_services_wear_update_text">Версия сервисов Google Play устарела. Они автоматически обновятся в ближайшее время.</string>
+    <string name="common_open_on_phone">Открыть на телефоне</string>
+    <string name="common_signin_button_text">Войти</string>
+    <string name="common_signin_button_text_long">Войти через аккаунт Google</string>
+    <string name="fcm_fallback_notification_channel_label">Другое</string>
+    <string name="s1">Сохранить изображение</string>
+    <string name="s2">Разрешить объявлению сохранить изображение в галерее?</string>
+    <string name="s3">Разрешить</string>
+    <string name="s4">Отклонить</string>
+    <string name="s5">Создать мероприятие</string>
+    <string name="s6">Разрешить объявлению создать мероприятие в календаре?</string>
+    <string name="s7">Тестовое объявление</string>
+    <string name="status_bar_notification_info_overflow">>999</string>
+    <string name="ACCEPT_EULA_BUTTON">Принять</string>
+    <string name="ADDITIONAL_DATA_NEEDED">Для запуска игры необходимо загрузить дополнительные файлы через Интернет.</string>
+    <string name="APPLICATION_EXITING_TEXT">Приложение будет закрыто.</string>
+    <string name="AUDIO_EXTRACTION_ERROR_MESSAGE">"Произошла фатальная ошибка извлечения аудио.
+Убедитесь, что у вас достаточно памяти."</string>
+    <string name="CANCEL_BUTTON">Отмена</string>
+    <string name="CANNOT_DOWNLOAD_LL_DATA">Data download authorization error. Is the time on your device set correctly?</string>
+    <string name="CANNOT_WRITE_DATA">Data write error. Is the Internal Memory or SDCard available?</string>
+    <string name="DATA_ACCESS_ERROR">Ошибка доступа к данным</string>
+    <string name="DATA_ACCESS_ERROR_MESSAGE">"Невозможно получить доступ к каталогу с внешними файлами.
+Убедитесь, что USB доступ не включен"</string>
+    <string name="DATA_INACCESSIBLE">Не удалось загрузить данные! Пожалуйста, убедитесь, что у вас есть активное подключение к сети!</string>
+    <string name="DECLARE_EULA_BUTTON">Отклонить</string>
+    <string name="DOWNLOADING_FILES_TEXT">Загрузка дополнительных файлов</string>
+    <string name="DOWNLOAD_COMPLETE">Загрузка завершена</string>
+    <string name="ESTIMATED_COMPLETION_TEXT">Время до окончания</string>
+    <string name="EULA1" />
+    <string name="EULA2">"Вы можете использовать эту игру в соответствии с лицензионным соглашением, опубликованным по адресу rockstargames.com/eula. Для получения доступа к особым (открываемым, загружаемым или сетевым) материалам, услугам или функциям может потребоваться ввод одноразового кода, внесение дополнительной платы и/или регистрация учетной записи через Интернет (для лиц, которым исполнилось 13 лет). Передать этот доступ другим лицам нельзя. Для использования некоторых функций может потребоваться подключение к Интернету, также они могут быть доступны не для всех игроков, а в течение 30 суток могут измениться условия предоставления услуг, либо сами услуги могут быть изменены или ликвидированы.
+
+Все содержание игры полностью вымышлено и никак не связано с реально существующими лицами, объектами и событиями. Разработчики и издатели игры никоим образом не поддерживают и не одобряют поведение, показанное в ней. Незаконное копирование игры, ее инженерный анализ, трансляция, публичная демонстрация, сдача в аренду и обход защиты от копирования строго запрещены.
+
+Rockstar Games 622 Broadway, New York, NY 10012 ©1999-2012 Rockstar Games, Inc. Rockstar Games, the Rockstar Games, Grand Theft Auto и соответствующие логотипы являются товарными знаками и/или зарегистрированными товарными знаками Take-Two Interactive Software, Inc. в США и/или других странах. Пиктограммы возрастного рейтинга и прочие обозначения и товарные знаки принадлежат соответствующим владельцам. Все права сохранены. 
+
+Информация о том, как вы играете, может быть показана на веб-страницах и в списках лидеров, включая расположенные по адресу http://www.rockstargames.com/socialclub. 
+
+В процессе игры вы можете выиграть различные призы. Дополнительная информация приведена по адресу http://www.rockstargames.com/socialclub/events.
+
+Подробности, официальные правила и сведения о том, как отказаться от некоторых функций Social Club, вы можете найти по адресу http://www.rockstargames.com/socialclub/privacy. 
+
+Описанные положения не имеют силы там, где противоречат законодательству. Покупка не обязательна. Поддерживается Rockstar Games, 622 Broadway, New York, NY, USA."</string>
+    <string name="EULA3" />
+    <string name="EULA4" />
+    <string name="EXIT_BUTTON">Выход</string>
+    <string name="EXPANDING_AUDIO_FILES">Расширение аудио файлов, пожалуйста, подождите...</string>
+    <string name="FATAL_AUDIO_EXTRACTION">Ошибка извлечения звука.</string>
+    <string name="FILES_TEXT">файлов</string>
+    <string name="LICENSE_ERROR">Невозможно подтвердить лицензию</string>
+    <string name="LICENSE_ERROR_MESSAGE">Не удалось найти действующую лицензию на это приложение. Пожалуйста, обратитесь в службу поддержки для получения дополнительной информации. Приложение будет закрыто.</string>
+    <string name="LOADING_MESSAGE">Загрузка. Пожалуйста, подождите...</string>
+    <string name="MINUTES_TEXT">мин</string>
+    <string name="NEXT_BUTTON">Далее</string>
+    <string name="PLEASE_WAIT_TEXT">Пожалуйста, подождите...</string>
+    <string name="RETURN_TEXT">Игра запущена - Вернуться в игру?</string>
+    <string name="SECONDS_TEXT">сек</string>
+    <string name="app_name">Grand Theft Auto III</string>
+    <string name="xperiaplayoptimized_content">true</string>
+</resources>
