@@ -1,0 +1,23 @@
+version: 2.12.1
+apkFileName: com.rockstargames.gtavc-1.09-free-www.apksum.com.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 24
+  targetSdkVersion: 26
+packageInfo:
+  forcedPackageId: 127
+versionInfo:
+  versionCode: 23
+  versionName: 1.09
+doNotCompress:
+- arsc
+- png
+- assets/SPLASH1.PNG
+- assets/assetfile.txt
+- assets/data/DrawBackfaces.txt
+- assets/data/ShadedMeshes.txt
+- assets/data/WhiteMeshes.txt
+- assets/filelist.txt
+- assets/texdb/gta3img.txt
