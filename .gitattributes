@@ -1,0 +1,5 @@
+assets/texdb/gta3img.dxt.dat filter=lfs diff=lfs merge=lfs -text
+assets/texdb/gta3img.etc.dat filter=lfs diff=lfs merge=lfs -text
+assets/texdb/gta3img.pvr.dat filter=lfs diff=lfs merge=lfs -text
+assets/anim/cuts_high.img filter=lfs diff=lfs merge=lfs -text
+assets/audio/sfx.raw filter=lfs diff=lfs merge=lfs -text

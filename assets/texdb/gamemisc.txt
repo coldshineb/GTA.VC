@@ -1,0 +1,138 @@
+cat=0 name=Default onfoot=10 slow=10 fast=10
+"Detail_Asphalt" width=128 height=128 png=8c502a27 img=76c5d768 isdetail=1 streammode=1
+"Detail_Concrete" width=128 height=128 png=6a830928 img=01828f13 isdetail=2 streammode=1
+"Detail_Grass" width=128 height=128 png=a115ce9a img=7fc900ea isdetail=3 streammode=1
+"Detail_Sand" width=128 height=128 png=4e09f802 img=ffa69a32 isdetail=4 streammode=1
+"Detail_Water" width=128 height=128 png=08fb2768 img=ed411882 isdetail=5 streammode=1
+"Detail_Bark" width=128 height=128 png=37d4c63d img=94ef2472 isdetail=6 streammode=1
+"Detail_Stucco" width=128 height=128 png=5774849e img=2ec3c1a8 isdetail=7 streammode=1
+"Detail_Rock" width=128 height=128 png=a0d5e77a img=d55b216d isdetail=8 streammode=1
+"Detail_Fabric" width=128 height=128 png=2e766f51 img=403eb0fd isdetail=9 streammode=1
+"kbpavementgrass256" width=256 height=256 png=f1641e67 img=340b3a63 hasdetail=2
+"whiteroadline_32" "affiliate=white"
+"cardebris_01" width=32 height=32 png=8f3dcd2b img=e830f313 alphamode=2
+"cardebris_02" width=32 height=32 png=5d9c753d img=43b94035 alphamode=2
+"cardebris_03" width=32 height=32 png=16280525 img=27faffc4 alphamode=2
+"cardebris_04" width=32 height=32 png=a34c3a84 img=fa7fefe6 alphamode=2
+"blood" width=16 height=16 png=95bdd8a7 img=15884b0f
+"flame1" width=64 height=64 png=5551923d img=0027d10e
+"flame5" width=64 height=64 png=08f0d119 img=26f822bc
+"gunflash1" width=32 height=32 png=25f97346 img=f432ec95
+"gunflash2" width=32 height=32 png=666808f6 img=2f412d5b
+"gunflash3" width=32 height=32 png=9b6678e2 img=c617c38e
+"gunflash4" width=32 height=32 png=918a2adb img=913eb219
+"gunshell" width=32 height=32 png=e885bacd img=4b30c841 alphamode=2
+"smoke1" width=32 height=32 png=046953fc img=1fc6b1d9 format=5
+"smoke2" width=32 height=32 png=43f90d9e img=42b75b64 format=5
+"smoke3" width=32 height=32 png=f24637ef img=aac8bbc1 format=5
+"smoke4" width=32 height=32 png=8223db22 img=2e906c01 format=5
+"smoke5" width=32 height=32 png=0a268fd4 img=f975d410 format=5
+"smokeII_3" width=32 height=32 png=9df6282a img=c84accb4 alphamode=2
+"corona" width=128 height=128 png=7582a95b img=b469b027 format=5
+"coronareflect" width=64 height=64 png=1896980d img=bb853f55 format=5
+"coronastar" width=128 height=128 png=880be4dd img=6f0e084b format=5
+"coronamoon" width=64 height=64 png=ce6f1fc6 img=09a4599d
+"coronaheadlightline" width=64 height=64 png=57e291e0 img=07b80846 format=5
+"coronahex" width=64 height=64 png=97b87f0c img=d62c46ff format=5
+"coronacircle" width=128 height=128 png=dbdf6ecf img=5e5eaee6 format=5
+"coronaringa" width=128 height=128 png=3c688a1e img=efcabf6e format=5
+"shad_car" width=64 height=64 png=99dca135 img=ba3a1108 alphamode=2
+"shad_ped" width=32 height=32 png=00e88a8e img=ba8df14e alphamode=2
+"shad_heli" width=64 height=64 png=a441c15d img=e7a502dd alphamode=2
+"shad_bike" width=64 height=64 png=02a74dfc img=ecba27ad alphamode=2
+"shad_exp" width=32 height=32 png=5b430f00 img=4fcb6dfd format=5
+"shad_rcbaron" width=32 height=32 png=6dac5f1a img=13bd6e6a alphamode=2
+"target256" width=256 height=256 png=3572938e img=707d5d10 alphamode=2
+"rubber1" "affiliate=rubber2"
+"rubber2" width=32 height=32 png=ab33dcc7 img=f3a6187c alphamode=2
+"rubber3" width=32 height=32 png=c7a90f50 img=0795d131 alphamode=2
+"rubber4" width=32 height=32 png=b661ebed img=9c2c1432 alphamode=2
+"rubber5" width=32 height=32 png=66fd098a img=e3da2d5a alphamode=2
+"dot" width=64 height=64 png=80969799 img=11aeef14 alphamode=2
+"heathaze" width=32 height=32 png=ae231109 img=67cdda9d alphamode=2
+"pointlight" width=32 height=32 png=1b96165f img=db0dc4d6 format=5
+"headlight" width=128 height=128 png=a0263224 img=ec6310df
+"waterclear256" width=256 height=256 png=d84d6a93 img=395fad52
+"waterwake" width=256 height=256 png=c5e8f541 img=65c57340 alphamode=2 forcez=1
+"waterreflection2" width=256 height=256 png=f8de08ef img=3e87cf5e
+"boatwake2" width=64 height=64 png=f0fcc082 img=f5dc7050 format=5
+"sandywater" width=32 height=32 png=43397da6 img=3a6bd76f alphamode=2
+"rainsmall" width=64 height=64 png=a3b858cc img=dc99150d format=5
+"raindrop4" width=64 height=64 png=ecce296f img=ebf1faf9 format=5
+"raindrip64" width=32 height=32 png=35146a7a img=7286d8d9 format=5
+"raindripb64" width=32 height=32 png=47bb7417 img=fc037017 format=5
+"raindrip64_d" width=32 height=32 png=2bae6525 img=564abf01 alphamode=2
+"raindripb64_d" width=32 height=32 png=5054657a img=d04e8f9e alphamode=2
+"splash1" width=32 height=32 png=283b7c41 img=d05a374d format=5
+"splash2" width=32 height=32 png=1e8f924b img=82cc1870 format=5
+"splash3" width=32 height=32 png=597ea06f img=8d6757d1 format=5
+"splash4" width=32 height=32 png=ef32d741 img=8b91ad88 format=5
+"splash5" width=32 height=32 png=0cb558b0 img=5964616a format=5
+"splash_up1" width=32 height=32 png=75ea88ed img=ed07f48d format=5
+"splash_up2" width=32 height=32 png=3825d9e4 img=916a58de format=5
+"waterspray1" width=64 height=64 png=e7053721 img=8e3bad04 format=5
+"waterspray2" width=64 height=64 png=c1751d4d img=b3bd969c format=5
+"waterspray3" width=64 height=64 png=530774b9 img=1f5158a6 format=5
+"carsplash_01" width=64 height=64 png=2b1d51dd img=517b0eb0 format=5
+"carsplash_02" width=64 height=64 png=d550c186 img=d5c06e8e format=5
+"carsplash_03" width=64 height=64 png=b45fe587 img=301796e0 format=5
+"carsplash_04" width=64 height=64 png=99026079 img=024343de format=5
+"particleskid" width=64 height=64 png=06f5baf0 img=f2682ad4 alphamode=2
+"explo01" width=32 height=32 png=b638f493 img=6e091ccb
+"explo02" width=32 height=32 png=0eddbd66 img=7db520d3
+"explo03" width=32 height=32 png=9ae99f8c img=0b72807a
+"explo04" width=32 height=32 png=a56ab052 img=039ece13
+"explo05" width=32 height=32 png=9ae1682d img=07936d27
+"explo06" width=32 height=32 png=546f1c73 img=b9143224
+"birdf_01" width=16 height=16 png=0543a407 img=f12e6369 alphamode=2
+"birdf_02" width=16 height=16 png=07de7866 img=7b005428 alphamode=2
+"birdf_03" width=16 height=16 png=e8d9814e img=348ed75b alphamode=2
+"birdf_04" "affiliate=birdf_02"
+"boats_01" "affiliate=boats_07"
+"boats_02" "affiliate=boats_08"
+"boats_03" width=64 height=64 png=1ab6c9f9 img=dba8cf37 alphamode=1
+"boats_04" width=64 height=64 png=91a5c601 img=c4908637 alphamode=1
+"boats_05" width=64 height=64 png=f6c8e435 img=4775a2d4 alphamode=1
+"boats_06" width=64 height=64 png=1ce6b473 img=a574db14 alphamode=1
+"boats_07" width=64 height=64 png=73a48ce3 img=0cdff6f2 alphamode=1
+"boats_08" width=64 height=64 png=5b57e5b1 img=40f56a32 alphamode=1
+"gameleaf01_64" width=64 height=64 png=1e16d109 img=26bb95d2 alphamode=2
+"gameleaf02_64" width=64 height=64 png=fed6d126 img=06c0d701 alphamode=2
+"letter" width=32 height=32 png=ee72e155 img=94d90193
+"newspaper01_64" width=64 height=64 png=c8df23ad img=9109fc01
+"newspaper02_64" width=64 height=64 png=1107418d img=c500e8e0
+"cloud1" width=64 height=64 png=5f1530a6 img=44e1d9f7 format=5
+"cloud2" width=64 height=64 png=e5d236e8 img=536838be format=5
+"cloud3" width=64 height=64 png=b537eaa7 img=f3e56513 format=5
+"cloudhilit" width=64 height=64 png=0f428ed5 img=51369ceb format=5
+"cloudmasked" width=64 height=64 png=a38ef8b7 img=01a6900c alphamode=2
+"streek" width=64 height=64 png=0034fcfb img=c8d7c520 format=5
+"bloodsplat2" width=64 height=64 png=d8f08418 img=471e1b35 alphamode=2
+"gunge" width=64 height=64 png=4fcce552 img=b82a11e4 alphamode=2
+"bloodpool_64" width=64 height=64 png=92b01ed5 img=a8687cc8 alphamode=2
+"outline_64" width=64 height=64 png=a0a880b0 img=caa823d6 alphamode=2
+"outline2_64" width=64 height=64 png=c5b57d71 img=6169019c alphamode=2
+"outline3_64" width=64 height=64 png=137c7b9a img=41c556c2 alphamode=2
+"spark" width=64 height=64 png=976451d2 img=a61d439f format=5
+"smoketrail" width=128 height=128 png=84257b0a img=9522a718 alphamode=2
+"beastie" width=16 height=16 png=cf786bfe img=2a875b9b alphamode=2
+"reflection01" width=64 height=64 png=fec1f778 img=265c2db2 format=5
+"white" width=16 height=16 png=35877b4f img=67b8dde0
+"collisionsmoke" width=64 height=64 png=3f1e8e89 img=048dee31 alphamode=2
+"bullethitsmoke" width=64 height=64 png=ed0a404e img=f91e2f3a alphamode=2
+"gunsmoke3" width=32 height=32 png=b4f6a0d0 img=843d1dfb format=5
+"goal" width=128 height=128 png=95478ac2 img=3cf8a03f format=5
+"walk_dont" width=64 height=64 png=61a61018 img=3557aa9a format=5
+"whee_rim64" width=64 height=64 png=9b2b9a9c img=f5d79e2b
+"wheel_alloy64" width=64 height=64 png=9faa1ad3 img=8f76bb3a
+"wheel_classic64" width=64 height=64 png=4ca86718 img=50bc7324
+"wheel_lighttruck64" width=64 height=64 png=488312ce img=1c2e5bf6
+"wheel_lightvan64" width=64 height=64 png=716c9358 img=cbc52f98
+"wheel_offroad64" width=64 height=64 png=f6143154 img=dca9f4cc
+"wheel_saloon64" width=64 height=64 png=2e10ea8b img=d4a3ae80
+"wheel_smallcar64" width=64 height=64 png=93270732 img=8790327a
+"wheel_sport64" width=64 height=64 png=becdbe70 img=e7deb406
+"wheel_truck64" width=64 height=64 png=c8c4f192 img=c0cea483
+"wincrack_32" width=32 height=32 png=de32d738 img=007a47ec alphamode=2
+"lamp_shad_64" width=64 height=64 png=c2525543 img=9df900d4 alphamode=2
+"zonewhite64" width=64 height=64 png=34393d38 img=3e537058 alphamode=2

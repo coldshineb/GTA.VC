@@ -1,0 +1,186 @@
+cat=0 name=Default onfoot=10 slow=10 fast=10
+"hud_accelerate" width=256 height=256 png=06c2ddbf img=40ae086f format=6 alphamode=2
+"hud_ak47" width=128 height=128 png=2fdab971 img=bdb42c83 alphamode=2
+"hud_analognub" width=64 height=64 png=350d498f img=027bce55 format=6 alphamode=2
+"hud_bat" width=128 height=128 png=2762335d img=d8c5902b alphamode=2
+"hud_baton" width=128 height=128 png=9be6c54c img=5a7a7da1 alphamode=2
+"hud_bike" width=256 height=256 png=f252c8cb img=307ebca6 format=6 alphamode=2
+"hud_boat" width=256 height=256 png=66618ecb img=75c05812 format=6 alphamode=2
+"hud_Brass-Knuckles" width=128 height=128 png=c7e21096 img=d5c7b3fb alphamode=2
+"hud_break" width=256 height=256 png=36d584e8 img=02605106 format=6 alphamode=2
+"hud_buy" width=256 height=256 png=3b89e91c img=91a14f82 format=6 alphamode=2
+"hud_camera" width=128 height=128 png=1fa928d4 img=25eab247 alphamode=2
+"hud_cam-toggle" width=256 height=256 png=aed3195d img=0638a540 format=6 alphamode=2
+"hud_car" width=256 height=256 png=0bb0eb4f img=95b14c23 format=6 alphamode=2
+"ButtonsKeyboard" width=256 height=256 png=d2bfbf02 img=233e078e alphamode=2
+"ButtonsXbox360" width=512 height=512 png=e0e402f0 img=77d2c39d alphamode=2
+"hud_chainsaw" width=128 height=128 png=9247ea51 img=9a6a3049 alphamode=2
+"hud_chopper" width=256 height=256 png=4729fb17 img=7eac42c3 format=6 alphamode=2
+"hud_chromedshotgun" width=128 height=128 png=843f98b1 img=5e5f0658 alphamode=2
+"hud_circle" width=256 height=256 png=e7c48ed6 img=f8cca52c format=6 alphamode=2
+"hud_cleaver" width=128 height=128 png=0d8e4a35 img=0664b46f alphamode=2
+"hud_detonator" width=128 height=128 png=d5a2b667 img=6041931b alphamode=2
+"hud_drive-toggle" width=256 height=256 png=69bbcbd0 img=3505ed26 format=6 alphamode=2
+"hud_enterandexit" width=256 height=256 png=755a0704 img=44e745c3 format=6 alphamode=2
+"hud_fist" width=128 height=128 png=b97f55f9 img=b1145d27 alphamode=2
+"hud_flame" width=128 height=128 png=4d4321e3 img=6a1a4635 alphamode=2
+"hud_golf" width=128 height=128 png=0f33022d img=fdc96c7e alphamode=2
+"hud_grenade" width=128 height=128 png=df0c2824 img=9d48190d alphamode=2
+"hud_hammer" width=128 height=128 png=521d4545 img=2d60ef9c alphamode=2
+"hud_handbrake" width=256 height=256 png=26797b5c img=68216f5e format=6 alphamode=2
+"hud_horn" width=256 height=256 png=876a3858 img=a2bd71ce format=6 alphamode=2
+"hud_jump" width=256 height=256 png=ad842bfa img=0ce153f1 format=6 alphamode=2
+"hud_katana" width=128 height=128 png=c358b691 img=36db0356 alphamode=2
+"hud_knife" width=128 height=128 png=d92d2d08 img=c6341389 alphamode=2
+"hud_left" width=256 height=256 png=f1e9a81f img=bf311f8f format=6 alphamode=2
+"hud_loadbar" width=512 height=16 png=4cbf1da0 img=f566e0e4 format=1 alphamode=2
+"hud_loadprogress" width=256 height=16 png=d5cb0efd img=007a488f format=1 alphamode=2
+"hud_lockon" width=256 height=256 png=18a4aa0c img=40be7070 format=6 alphamode=2
+"hud_m4" width=128 height=128 png=e694fbd4 img=ab338ff9 alphamode=2
+"hud_m16" width=128 height=128 png=4aca2e7c img=73bcb626 alphamode=2
+"hud_m60" width=128 height=128 png=b5f3ded1 img=99b91132 alphamode=2
+"hud_machette" width=128 height=128 png=f873c2f9 img=4b0e8c65 alphamode=2
+"hud_minigun" width=128 height=128 png=b6fe8f4c img=45b487b1 alphamode=2
+"hud_mission_bullion" width=32 height=32 png=eb5700fa img=2c514c10 format=1 alphamode=2
+"hud_mission_clock" width=32 height=32 png=fb0c7d38 img=7bb27f0d format=1 alphamode=2
+"hud_mission_kill" width=32 height=32 png=71bf7bbe img=3ea1459d format=1 alphamode=2
+"hud_mission_lady" width=32 height=32 png=244562ce img=fe61debd format=1 alphamode=2
+"hud_mission_man" width=32 height=32 png=7f3e7e86 img=8206bb07 format=1 alphamode=2
+"hud_mission_money" width=32 height=32 png=aca08410 img=bb0df66d format=1 alphamode=2
+"hud_molotov" width=128 height=128 png=12c9cb9c img=5a853699 alphamode=2
+"hud_mp5" width=128 height=128 png=e4e0c7fd img=a397fa4c alphamode=2
+"hud_Nipple" width=256 height=128 png=24818921 img=33c1f82a alphamode=2
+"hud_pause" width=256 height=256 png=26f67edf img=fb17a202 format=6 alphamode=2
+"hud_pistol" width=128 height=128 png=9a500148 img=95459459 alphamode=2
+"hud_punch" width=256 height=256 png=8301e781 img=31d2e431 format=6 alphamode=2
+"hud_python" width=128 height=128 png=ed657f16 img=f15e41a5 alphamode=2
+"hud_radar_preview" width=256 height=256 png=328b7797 img=03bd3f5e alphamode=2
+"hud_radar_save" width=16 height=16 png=e2098d2d img=fbb27958 alphamode=1
+"hud_RadarKeyBG" width=512 height=512 png=e4d2b4b9 img=530a9cda alphamode=2
+"hud_RadarMap3" width=1024 height=1024 png=cc40919f img=504aa81c alphamode=2
+"hud_right" width=256 height=256 png=7b691adf img=b66c55cf format=6 alphamode=2
+"hud_rocket" width=128 height=128 png=21c0507b img=91fbe70b alphamode=2
+"hud_rugger" width=128 height=128 png=04768b3c img=e8203a9c alphamode=2
+"hud_run" width=256 height=256 png=4b3e3d53 img=b0a259e9 format=6 alphamode=2
+"hud_screwdriver" width=128 height=128 png=cff430ac img=416c6af6 alphamode=2
+"hud_shoot" width=256 height=256 png=82b50397 img=52185739 format=6 alphamode=2
+"hud_shotgun" width=128 height=128 png=9bcb3aac img=0283db8d alphamode=2
+"hud_sniper" width=128 height=128 png=5b07b866 img=e01fb86a alphamode=2
+"hud_sniper2" width=128 height=128 png=67ca11fc img=725c90e8 alphamode=2
+"hud_spaz" width=128 height=128 png=6342b992 img=dbd6680a alphamode=2
+"hud_stubbs" width=128 height=128 png=803156e3 img=3511e7b3 alphamode=2
+"hud_summary_preview" width=512 height=256 png=f9f27702 img=f2beda93 alphamode=2
+"hud_tank_left" width=256 height=256 png=56d88af1 img=b2037a46 format=6 alphamode=2
+"hud_tank_right" width=256 height=256 png=84fca367 img=8aa8ddbc format=6 alphamode=2
+"hud_target" width=256 height=256 png=c44c47ea img=5b8f036a alphamode=2
+"hud_teargas" width=128 height=128 png=78c8c77a img=63d85474 alphamode=2
+"hud_tec9" width=128 height=128 png=aaedcf99 img=af722266 alphamode=2
+"hud_throw" width=256 height=256 png=0588df79 img=e4aceb5f format=6 alphamode=2
+"hud_timer" width=256 height=128 png=bcfc37c2 img=429342e8 alphamode=2
+"hud_tut_accelerate" width=32 height=32 png=1abe2676 img=e5eab5db format=1 alphamode=2
+"hud_tut_activate" width=32 height=32 png=39165220 img=18de0b66 format=1 alphamode=2
+"hud_tut_brake" width=32 height=32 png=2c373803 img=21d1e6d2 format=1 alphamode=2
+"hud_tut_buy" width=32 height=32 png=b8788c81 img=ce5a7b00 format=1 alphamode=2
+"hud_tut_camera" width=32 height=32 png=08add1c5 img=11d3f6b5 format=1 alphamode=2
+"hud_tut_car" width=32 height=32 png=c9e0a1ff img=8f884e4d format=1 alphamode=2
+"hud_tut_cellphone" width=32 height=32 png=115a1d46 img=33363b82 alphamode=2
+"hud_tut_enter" width=32 height=32 png=3338aa8f img=c5f0dbbf format=1 alphamode=2
+"hud_tut_exit" width=32 height=32 png=4ad366cc img=be1343ac format=1 alphamode=2
+"hud_tut_handbrake" width=32 height=32 png=a786c2e6 img=3a636186 format=1 alphamode=2
+"hud_tut_horn" width=32 height=32 png=c83e8932 img=01ce7a0c format=1 alphamode=2
+"hud_tut_jump" width=32 height=32 png=96c17060 img=862cd3a0 format=1 alphamode=1
+"hud_tut_left" width=32 height=32 png=9d5f53f7 img=80dafb91 format=1 alphamode=2
+"hud_tut_lockon" width=32 height=32 png=298796a8 img=43a89e65 format=1 alphamode=2
+"hud_tut_preview" width=512 height=256 png=4f3d3cbf img=3d8e7600 format=6 alphamode=2
+"hud_tut_punch" width=32 height=32 png=a5cbfdcd img=03040493 format=1 alphamode=2
+"hud_tut_right" width=32 height=32 png=ccd19215 img=63112d4d format=1 alphamode=2
+"hud_tut_run" width=32 height=32 png=7526058c img=f459abc6 format=1 alphamode=2
+"hud_tut_save" width=32 height=32 png=68000676 img=2bc6415d format=1 alphamode=2
+"hud_tut_shoot" width=32 height=32 png=adc589a6 img=7ac3827a format=1 alphamode=2
+"hud_tut_tankleft" width=32 height=32 png=9cd69006 img=19522e0b format=1 alphamode=2
+"hud_tut_tankright" width=32 height=32 png=b38bdf97 img=359f21cf format=1 alphamode=2
+"hud_tut_throw" width=32 height=32 png=b4fa102f img=2642dfea format=1 alphamode=2
+"hud_tut_zoomin" width=32 height=32 png=f21fd090 img=3abbe636 format=1 alphamode=2
+"hud_tut_zoomout" width=32 height=32 png=c7ccb87d img=fd3eaab0 format=1 alphamode=2
+"hud_uzi" width=128 height=128 png=f2aed143 img=89a22d26 alphamode=2
+"hud_uzi2" width=128 height=128 png=1e8c4e9b img=6d774e6a alphamode=2
+"hud_white" width=16 height=16 png=9b00b8d9 img=01a4165c alphamode=2
+"hud_zoom-" width=256 height=256 png=c029567a img=4835f5eb format=6 alphamode=2
+"hud_zoom+" width=256 height=256 png=f1fab886 img=3dec9fd3 format=6 alphamode=2
+"hud_arrow" width=32 height=32 png=19dca0bf img=27f94ab9 format=1 alphamode=2
+"hud_bikers" width=16 height=16 png=f3225a72 img=d2eed0f4 format=1 alphamode=1
+"hud_boatyard" width=16 height=16 png=0d47ea29 img=427c875e format=1 alphamode=1
+"hud_Cellphone" width=256 height=256 png=50b17ca7 img=32d7dba5 format=6 alphamode=2
+"hud_club" width=16 height=16 png=5aa836bb img=aa2b08e7 format=1 alphamode=1
+"hud_cubans" width=16 height=16 png=60f9081f img=8274fbb5 format=1 alphamode=1
+"hud_filmstudio" width=16 height=16 png=ea64643b img=5db61ade format=1 alphamode=1
+"hud_gun" width=16 height=16 png=8063f4fd img=4467fdcc format=1 alphamode=1
+"hud_haitians" width=16 height=16 png=65cf4112 img=98f5e4aa format=1 alphamode=1
+"hud_hardware" width=16 height=16 png=def14375 img=0ed091ca format=1 alphamode=1
+"hud_icecream" width=16 height=16 png=83deb83b img=f549881f format=1 alphamode=1
+"hud_kcabs" width=16 height=16 png=5ba95519 img=e033937f format=1 alphamode=1
+"hud_laserdot" width=16 height=16 png=2d2cb0bf img=5a232967 format=1 alphamode=2
+"hud_lovefist" width=16 height=16 png=305056eb img=02a01976 format=1 alphamode=1
+"hud_phone" width=16 height=16 png=ba246394 img=d02eae7d format=1 alphamode=2
+"hud_printworks" width=16 height=16 png=8d3ae25a img=dc03b799 format=1 alphamode=1
+"hud_property" width=16 height=16 png=d0f69258 img=cc2d7433 format=1 alphamode=1
+"hud_radar_avery" width=16 height=16 png=2ef8ec06 img=0bb8b823 format=1 alphamode=1
+"hud_radar_biker" width=16 height=16 png=0dfb9c20 img=f08d424f format=1 alphamode=1
+"hud_radar_centre" width=16 height=16 png=82234a79 img=64539ff3 format=1 alphamode=2
+"hud_radar_cortez" width=16 height=16 png=0f99bdc5 img=99716c59 format=1 alphamode=1
+"hud_radar_diaz" width=16 height=16 png=3cac5150 img=24711f40 format=1 alphamode=1
+"hud_radar_kent" width=16 height=16 png=00b33810 img=a0d172c6 format=1 alphamode=1
+"hud_radar_lawyer" width=16 height=16 png=a6f4376a img=1cb0c47a format=1 alphamode=1
+"hud_radar_north" width=16 height=16 png=d714c425 img=73c3d2ff format=1 alphamode=2
+"hud_radar_phil" width=16 height=16 png=3d2016b9 img=ddbfcc24 format=1 alphamode=1
+"hud_radar_strip" width=16 height=16 png=d83138c6 img=f08c838f format=1 alphamode=1
+"hud_radardisc" width=256 height=256 png=cb06dcb4 img=d073d19c format=4 alphamode=2
+"hud_REmotion" width=16 height=16 png=70f4c75d img=341a1333 format=1 alphamode=2
+"hud_REspantoso" width=16 height=16 png=0190e9fc img=a3d55d03 format=1 alphamode=1
+"hud_RFever" width=16 height=16 png=922c9d42 img=d22d8111 format=1 alphamode=1
+"hud_RFlash" width=16 height=16 png=6acb427d img=07957899 format=1 alphamode=1
+"hud_RKchat" width=16 height=16 png=4f1555fd img=3c2372e6 format=1 alphamode=1
+"hud_RVCN" width=16 height=16 png=c6dd70f3 img=b5442ad6 format=1 alphamode=1
+"hud_RVCPR" width=16 height=16 png=a04aafbd img=e50868d8 format=1 alphamode=1
+"hud_RVRock" width=16 height=16 png=c2253e9a img=80031e9d format=1 alphamode=1
+"hud_RWave" width=16 height=16 png=136bc519 img=17d20bb1 format=1 alphamode=1
+"hud_RWildstyle" width=16 height=16 png=a80a2f6c img=c50a1684 format=1 alphamode=1
+"hud_sitelaser" width=256 height=256 png=e5319112 img=90a9b85c alphamode=2
+"hud_siteM16" width=128 height=128 png=7a6ae10f img=53ac2e6a alphamode=2
+"hud_siterocket" width=128 height=128 png=0786dc42 img=71eef65b
+"hud_sitesniper" width=256 height=256 png=761b8fde img=7f8a4df7 alphamode=2
+"hud_spray" width=16 height=16 png=2cfb7199 img=9bce2b63 format=1 alphamode=1
+"hud_SunYard" width=16 height=16 png=d77f9c50 img=1e92f486 format=1 alphamode=1
+"hud_tommy" width=16 height=16 png=c876bc4e img=904a35b6 format=1 alphamode=1
+"hud_tshirt" width=16 height=16 png=aae22d58 img=3b5ae146 format=1 alphamode=1
+"hud_viewfinder_128" width=128 height=128 png=f18d658d img=0d36580d alphamode=1
+"hud_rockets" width=256 height=256 png=86574ec4 img=70b84d59 format=6 alphamode=2
+"hud_exitcar" width=256 height=256 png=88814c98 img=b1d4349d format=6 alphamode=2
+"hud_exitbike" width=256 height=256 png=1a1b426e img=c8520fbc format=6 alphamode=2
+"hud_exithelicopter" width=256 height=256 png=1d97674c img=5d3c33d5 format=6 alphamode=2
+"hud_bomb" width=256 height=256 png=da592603 img=7811bd46 format=6 alphamode=2
+"hud_swapgun" width=256 height=256 png=6fd4aa66 img=031cec3e format=6 alphamode=2
+"hud_heliDrop" width=256 height=256 png=ddba4ee5 img=b593b53c format=6 alphamode=2
+"hud_exit" width=256 height=256 png=2a7937f3 img=61a72ac8 format=6 alphamode=2
+"hud_tut_rockets" width=32 height=32 png=3938e553 img=8457ebc9 alphamode=2
+"hud_tut_swapgun" width=32 height=32 png=43a142bb img=2c1e0a15 alphamode=2
+"hud_ShieldIcon" width=32 height=32 png=2ed52d9e img=8ef06e71 alphamode=2
+"hud_StarIcon" width=32 height=32 png=90213ed1 img=a5b7bb5b alphamode=2
+"hud_HeartIcon" width=32 height=32 png=6cdc5eef img=26e5915d alphamode=2
+"hud_timer_french" width=256 height=128 png=48019e75 img=f15bf684 format=6 alphamode=2
+"hud_timer_german" width=256 height=128 png=3da7b17a img=84a59c0c format=6 alphamode=2
+"hud_timer_italian" width=256 height=128 png=de25cf1e img=86a51a6b format=6 alphamode=2
+"hud_timer_japanese" width=256 height=128 png=f6108b53 img=5f89199b format=6 alphamode=2
+"hud_timer_korean" width=256 height=128 png=fb34bd18 img=6d90f83c format=6 alphamode=2
+"hud_timer_russian" width=256 height=128 png=439eb156 img=834359dc format=6 alphamode=2
+"hud_timer_spanish" width=256 height=128 png=97bb1768 img=c6b45edb format=6 alphamode=2
+"hud_tut_preview_french" width=512 height=256 png=4d15a504 img=52a85ac5 format=1 alphamode=2
+"hud_tut_preview_german" width=512 height=256 png=fb427428 img=c6af94bf format=1 alphamode=2
+"hud_tut_preview_italian" width=512 height=256 png=78f4ce50 img=a8b95692 format=1 alphamode=2
+"hud_tut_preview_japanese" width=512 height=256 png=70077a83 img=5cfbc977 format=1 alphamode=2
+"hud_tut_preview_korean" width=512 height=256 png=57686cfd img=6a6d8994 format=1 alphamode=2
+"hud_tut_preview_russian" width=512 height=256 png=c0dbee77 img=071ff4d8 format=1 alphamode=2
+"hud_tut_preview_spanish" width=512 height=256 png=4fa06368 img=52749e79 format=1 alphamode=2
+"hud_plane" width=256 height=256 png=d27826e9 img=b4d43fb6 alphamode=2
+"hud_exitplane" width=256 height=256 png=5d272222 img=8cb19a5e alphamode=2
+"hud_rpg" width=128 height=128 png=b637f7a9 img=55967709 alphamode=2

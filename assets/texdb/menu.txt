@@ -1,0 +1,35 @@
+cat=0 name=Default onfoot=10 slow=10 fast=10
+"menu_Lawyer" width=512 height=1024 png=4c256b28 img=b9561f8b hasbias=1 alphamode=2
+"menu_Audio" width=128 height=128 png=8692a3d3 img=e90f62a6 alphamode=2
+"menu_Brief" width=128 height=128 png=faa03a7a img=e762319b alphamode=2
+"menu_Brief2" width=128 height=128 png=56db4bd4 img=6f83a1da alphamode=2
+"menu_Cheats" width=128 height=128 png=fd5ec937 img=d767ef7e alphamode=2
+"menu_Controls" width=128 height=128 png=7f489cc6 img=338b436f alphamode=2
+"menu_Display2" width=128 height=128 png=0f698121 img=96acc22c alphamode=2
+"menu_Help" width=128 height=128 png=d97daaf5 img=0bef3970 alphamode=2
+"menu_Language" width=128 height=128 png=c3689bf2 img=9b893dfc alphamode=2
+"menu_ResumeGame" width=128 height=128 png=648a6661 img=43edad94 alphamode=2
+"menu_Save" width=128 height=128 png=5a711132 img=fdcd3b86 alphamode=2
+"menu_Settings" width=128 height=128 png=493c83e4 img=b204c136 alphamode=2
+"menu_StartGame" width=128 height=128 png=2edd6915 img=f778d6e1 alphamode=2
+"menu_Stats" width=128 height=128 png=11d45dab img=e40b3371 alphamode=2
+"menu_BG" width=256 height=256 png=71c704d0 img=cbfb86ed
+"menu_bars" width=1024 height=512 png=8322dfb4 img=a6ee0447 format=4 hasbias=1 alphamode=2
+"menu_OptionsBar" width=1024 height=128 png=c6664a65 img=76dc43fa format=3 hasbias=1 alphamode=2
+"menu_Border" width=256 height=256 png=05635177 img=f51ee423 alphamode=2
+"menu_EmptyBar" width=128 height=32 png=884eecbd img=2da9fc7d format=4 alphamode=2
+"menu_FullBar" width=128 height=32 png=ff9bdd0e img=80ab8a9a format=4 alphamode=2
+"menu_Nub" width=32 height=32 png=0939c09b img=9427679f format=4 alphamode=2
+"menu_VCLogo" width=512 height=512 png=be68f66c img=a8cb2f02 format=3 hasbias=1 alphamode=2
+"LegalText_French" width=1024 height=512 png=1d6728e8 img=e31acfcc hasbias=1 alphamode=2
+"LegalText_Italian" width=1024 height=512 png=9ac9ab8d img=0c52c376 hasbias=1 alphamode=2
+"LegalText_Spanish" width=1024 height=512 png=2b91912e img=aea2cbee hasbias=1 alphamode=2
+"LegalText_German" width=1024 height=512 png=91c8ef06 img=503793d6 hasbias=1 alphamode=2
+"LegalText_Russian" width=1024 height=512 png=1d791626 img=62fd5d1a hasbias=1 alphamode=2
+"LegalText_Japanese" width=1024 height=512 png=95699bb3 img=ea60ff7c hasbias=1 alphamode=2
+"LegalText_English" width=1024 height=512 png=d4ffb47e img=2fbf3c86 hasbias=1 alphamode=2
+"LegalText_Korean" width=1024 height=512 png=33a053ec img=f63ab997 format=6 hasbias=1 alphamode=2
+"menu_Menu" width=128 height=128 png=70097ef3 img=699b3606 alphamode=2
+"menu_Delete" width=128 height=128 png=d16cefc2 img=0132d8e8 alphamode=2
+"menu_Quit" width=128 height=128 png=3af3c4f7 img=88bd6b5b alphamode=2
+"menu_Shopping" width=128 height=128 png=64d0e8a9 img=4961983e alphamode=2
